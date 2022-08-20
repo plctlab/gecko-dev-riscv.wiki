@@ -1,6 +1,6 @@
 # spidermonkey build
 
-mozconfig file
+edit mozconfig file
 
 ```bash
 # Build only the JS shell
