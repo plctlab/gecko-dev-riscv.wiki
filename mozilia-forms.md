@@ -75,7 +75,7 @@ How commonly used is the architecture you are targeting?
 > RISCV64 ip designs have been released by Sifive and licensed to chip manufacturers for production.
 
 What use cases does SpiderMonkey running on this port open up which were closed before?
-> no
+> Firefox will enable jit on  Operating system distributions which support riscv64.
 
 What use case(s) does this open for Firefox?
 > no
