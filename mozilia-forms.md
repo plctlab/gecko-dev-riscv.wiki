@@ -64,7 +64,15 @@ You are involved in developing spidermonkey in general
 Finally, we want to understand what communities this port serves. It helps us determine the relevance and the importance of the work
 
 How commonly used is the architecture you are targeting?
-> Operating system distributions such as openeuler, ubuntu, fedora and deepian already support the riscv64 architecture. riscv64 ip designs have been released by Sifive and licensed to chip manufacturers for production.
+> Operating system distributions such as openeuler, ubuntu, fedora and deepian already support the riscv64 architecture. 
+
+> Opensource software:
+> * [LibreOffice](https://www.phoronix.com/news/LibreOffice-RISC-V-64-bit-Build) support riscv64
+> * [Opencv](https://github.com/opencv/opencv/pull/20278) support rvv1.0.
+> * [Chromium](https://groups.google.com/a/groups.riscv.org/g/sw-dev/c/PCGVIH2dDJg?pli=1) be built successfully for riscv64.
+> * [v8](https://chromium-review.googlesource.com/c/v8/v8/+/2571344) supoort riscv64 backend.
+
+> RISCV64 ip designs have been released by Sifive and licensed to chip manufacturers for production.
 
 What use cases does SpiderMonkey running on this port open up which were closed before?
 > no
