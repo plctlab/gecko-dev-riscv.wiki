@@ -72,13 +72,13 @@ What use case(s) does this open for Firefox?
 > no
 
 Is there a business case for this port for Mozilla or Firefox?
-> 
+>  no
 
 Any other comments regarding impacts the port may have more broadly?
 Relevant information may be:
 
 Planned work not captured by the above questions
->
+> no
 
 Do you have any further information you’d like us to know?
->
+> no
