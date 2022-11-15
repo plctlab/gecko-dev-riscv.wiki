@@ -1,4 +1,4 @@
-**Overall impact of the Port**
+# **Overall impact of the Port**
 
 Is the stack-direction the same as x86?
 >yes
@@ -31,7 +31,7 @@ Whether the port is similar to existing third-party SpiderMonkey ports.
 > no
 
 
-**Maintenance of the port**
+# **Maintenance of the port**
 
 SpiderMonkey is an actively developed project, the SpiderMonkey team is not responsible for independent ports. Maintaining a port requires multiple hours per week of dedicated work. At times, when larger changes are made to the engine, this may grow to several days to several weeks. To make sure the port is successful, we want to understand what resources you have available to maintain it.
 
@@ -59,7 +59,8 @@ You are involved in developing spidermonkey in general
 > PLCT Lab provides financial support.
 
 
-**Establishing relevance of the port***
+# **Establishing relevance of the port**
+
 Finally, we want to understand what communities this port serves. It helps us determine the relevance and the importance of the work
 
 How commonly used is the architecture you are targeting?
