@@ -79,6 +79,7 @@ ac_add_options --disable-bootstrap
 ac_add_options --disable-rust-simd
 ac_add_options --enable-jit
 ```
+For more information about cofig, refer to https://firefox-source-docs.mozilla.org/js/build.html#setting-up-a-mozconfig
 
 ### Build zlib
 
